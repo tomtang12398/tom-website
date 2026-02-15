@@ -1,0 +1,38 @@
+/* Shared page styles */
+.page {
+    max-width: 100%;
+}
+
+.page__header {
+    margin-bottom: 32px;
+}
+
+.page__title {
+    font-family: 'Outfit', sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 10px;
+}
+
+.page__subtitle {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    max-width: 600px;
+}
+
+.page__posts {
+    display: flex;
+    flex-direction: column;
+}
+
+@media (max-width: 768px) {
+    .page__title {
+        font-size: 1.6rem;
+    }
+
+    .page__subtitle {
+        font-size: 0.9rem;
+    }
+}

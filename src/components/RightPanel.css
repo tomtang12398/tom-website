@@ -1,0 +1,84 @@
+.right-panel__section {
+    margin-bottom: 32px;
+}
+
+.right-panel__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.right-panel__tickers {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* Ticker */
+.ticker {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    border-radius: var(--radius-md);
+    transition: background var(--transition-fast);
+}
+
+.ticker:hover {
+    background: var(--bg-card-hover);
+}
+
+.ticker__left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ticker__icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--bg-tag);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+}
+
+.ticker__symbol {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.ticker__label {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+}
+
+.ticker__right {
+    text-align: right;
+}
+
+.ticker__price {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    font-variant-numeric: tabular-nums;
+}
+
+.ticker__change {
+    font-size: 0.68rem;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+}
+
+.ticker__change--green {
+    color: var(--green);
+}
+
+.ticker__change--red {
+    color: var(--red);
+}

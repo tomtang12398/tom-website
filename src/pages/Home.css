@@ -1,0 +1,276 @@
+.home__hero {
+    margin-bottom: 40px;
+}
+
+.home__hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 16px;
+    background: var(--accent-light);
+    color: var(--accent);
+    font-size: 0.82rem;
+    font-weight: 600;
+    border-radius: var(--radius-full);
+    margin-bottom: 16px;
+    letter-spacing: 0.3px;
+}
+
+.home__hero-title {
+    font-family: 'Outfit', sans-serif;
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 14px;
+    line-height: 1.2;
+}
+
+.home__hero-accent {
+    background: linear-gradient(135deg, var(--accent), var(--accent-soft));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.home__hero-subtitle {
+    font-size: 1.05rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    max-width: 600px;
+    margin-bottom: 20px;
+}
+
+.home__hero-credentials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.home__credential {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 14px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-full);
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    transition: all var(--transition-fast);
+}
+
+.home__credential:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+/* Skills */
+.home__skills {
+    margin-bottom: 40px;
+}
+
+.home__skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.home__skill-tag {
+    padding: 6px 14px;
+    background: var(--bg-tag);
+    border-radius: var(--radius-full);
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--text-tag);
+    transition: all var(--transition-fast);
+    cursor: default;
+}
+
+.home__skill-tag:hover {
+    background: var(--accent);
+    color: white;
+    transform: translateY(-1px);
+}
+
+/* Featured */
+.home__featured {
+    margin-bottom: 40px;
+}
+
+/* Experience */
+.home__experience {
+    margin-bottom: 40px;
+}
+
+.home__timeline {
+    position: relative;
+    padding-left: 24px;
+}
+
+.home__timeline::before {
+    content: '';
+    position: absolute;
+    left: 5px;
+    top: 8px;
+    bottom: 8px;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--accent), var(--border));
+    border-radius: 2px;
+}
+
+.home__timeline-item {
+    position: relative;
+    padding-bottom: 28px;
+}
+
+.home__timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.home__timeline-dot {
+    position: absolute;
+    left: -22px;
+    top: 6px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 2px solid var(--bg-primary);
+    box-shadow: 0 0 0 3px var(--accent-light);
+}
+
+.home__timeline-content {
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    padding: 16px 20px;
+    transition: all var(--transition-fast);
+}
+
+.home__timeline-content:hover {
+    border-color: var(--border);
+    box-shadow: var(--shadow-sm);
+}
+
+.home__timeline-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.home__timeline-company {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.home__timeline-period {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.home__timeline-role {
+    font-size: 0.85rem;
+    color: var(--accent);
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.home__timeline-highlights {
+    list-style: none;
+    padding: 0;
+}
+
+.home__timeline-highlights li {
+    position: relative;
+    padding-left: 16px;
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 4px;
+}
+
+.home__timeline-highlights li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: bold;
+}
+
+/* Education */
+.home__education {
+    margin-bottom: 40px;
+}
+
+.home__edu-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.home__edu-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    padding: 20px 24px;
+    transition: all var(--transition-fast);
+}
+
+.home__edu-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+}
+
+.home__edu-card h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.home__edu-degree {
+    font-size: 0.88rem;
+    color: var(--accent);
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.home__edu-period {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.home__edu-courses {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+    .home__hero-title {
+        font-size: 1.8rem;
+    }
+
+    .home__hero-subtitle {
+        font-size: 0.95rem;
+    }
+
+    .home__hero-credentials {
+        gap: 6px;
+    }
+
+    .home__credential {
+        font-size: 0.75rem;
+        padding: 4px 10px;
+    }
+}
